@@ -1,0 +1,791 @@
+{
+  "last_reviewed": "2026-12-24",
+  "home_base": "Monona, Wisconsin",
+  "currency": "USD",
+  "cost_adjusted_benchmark_id": "la-taguara-east-washington",
+  "restaurants": [
+    {
+      "id": "la-taguara-east-washington",
+      "name": "La Taguara — East Washington",
+      "status": "visited",
+      "format": "restaurant",
+      "cuisines": [
+        "Venezuelan"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "3502 E Washington Ave"
+      },
+      "ownership": "Locally owned",
+      "personal_summary": "Exceptional. Current cost-adjusted benchmark.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://lataguara-madison.com/east-washington"
+        },
+        {
+          "type": "menu",
+          "url": "https://lataguara-madison.com/menu/east-washington"
+        },
+        {
+          "type": "official_site",
+          "url": "https://lataguara-madison.com/"
+        }
+      ]
+    },
+    {
+      "id": "habaneros",
+      "name": "Habanero's",
+      "status": "visited",
+      "format": "restaurant",
+      "cuisines": [
+        "Mexican"
+      ],
+      "location": null,
+      "personal_summary": "Established favorite.",
+      "discovery_notes": "East and North Madison locations are listed. Visited branch unspecified.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "public_listing",
+          "url": "https://isthmus.com/locations/habaneros-mexican-grill/"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://isthmus.com/locations/habaneros-mexican-grill_1/"
+        },
+        {
+          "type": "third_party_menu",
+          "url": "https://www.ubereats.com/store/habaneros-mexican-grill-2933-north-sherman-avenue/5QVlKZMyWguvjKhBCW5aTA"
+        }
+      ]
+    },
+    {
+      "id": "ians-pizza",
+      "name": "Ian's Pizza",
+      "status": "visited",
+      "format": "restaurant",
+      "cuisines": [
+        "Pizza"
+      ],
+      "location": null,
+      "personal_summary": "Established rotation.",
+      "discovery_notes": "Madison menu and locations verified. Visited branch unspecified.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://ianspizza.com/city/madison/"
+        },
+        {
+          "type": "menu",
+          "url": "https://ianspizza.com/menu/madison/"
+        }
+      ]
+    },
+    {
+      "id": "qdoba",
+      "name": "Qdoba",
+      "status": "visited",
+      "format": "restaurant",
+      "cuisines": [
+        "Mexican-inspired"
+      ],
+      "location": null,
+      "ownership": "National chain",
+      "personal_summary": "Reliable convenience option.",
+      "discovery_notes": "Monona is listed by the franchise operator. Visited branch unspecified.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.roaringforkrestaurantgroup.com/restaurant-locations"
+        },
+        {
+          "type": "official_location",
+          "url": "https://locations.qdoba.com/us/wi/madison"
+        }
+      ]
+    },
+    {
+      "id": "swad-monona",
+      "name": "Swad",
+      "status": "visited",
+      "format": "restaurant",
+      "cuisines": [
+        "Indian"
+      ],
+      "location": {
+        "community": "Monona",
+        "address": "6007 Monona Dr"
+      },
+      "personal_summary": "Good.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.swadmonona.com/swad-contact-information"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.swadmonona.com/swad-indian-restaurant-menu"
+        }
+      ]
+    },
+    {
+      "id": "swagat-sun-prairie",
+      "name": "Swagat — Sun Prairie",
+      "status": "planned",
+      "format": "restaurant",
+      "cuisines": [
+        "Indian"
+      ],
+      "location": {
+        "community": "Sun Prairie",
+        "address": "298 S Grand Ave"
+      },
+      "discovery_notes": "The location's menu lists masala dosa and chicken dum biryani.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.swagatmadison.com/contact"
+        },
+        {
+          "type": "menu",
+          "url": "https://order.toasttab.com/online/swagat-sun-praire-298-south-grand-avenue"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://visitsunprairie.com/places/swagat-indian-cuisine/"
+        }
+      ]
+    },
+    {
+      "id": "el-sabor-de-puebla-fourth",
+      "name": "El Sabor de Puebla — Fourth Street",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Mexican",
+        "Puebla"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "305 N 4th St"
+      },
+      "ownership": "Family-owned",
+      "discovery_notes": "Ask whether mole is available at this location.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.pueblamadison.com/locations-hours"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.pueblamadison.com/menu"
+        },
+        {
+          "type": "official_site",
+          "url": "https://www.pueblamadison.com/about"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://isthmus.com/locations/el-sabor-de-puebla/"
+        }
+      ]
+    },
+    {
+      "id": "la-pollera-colombiana-east",
+      "name": "La Pollera Colombiana — East Washington",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Colombian"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "3579 E Washington Ave"
+      },
+      "discovery_notes": "Try bandeja paisa for a direct cross-cuisine comparison near La Taguara.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "menu",
+          "url": "https://lapolleracolombianarestaurantwi.com/la-pollera-colombiana-restaurant/locations/"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.madisonwi.com/international-restaurants/la-pollera-colombiana/"
+        }
+      ]
+    },
+    {
+      "id": "hot-n-spicy-monona-drive",
+      "name": "Hot 'n Spicy",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Lao",
+        "Thai"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "4604 Monona Dr"
+      },
+      "discovery_notes": "Try the drunken noodles at the storefront in the former Mishqui space. Some listings still show the neighboring 4602 address.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "menu",
+          "url": "https://hotnspicywi.square.site/"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://ibmadison.com/hot-n-spicy-moves-into-former-mishqui-peruvian-bistro-location-on-monona-drive/"
+        },
+        {
+          "type": "third_party_menu",
+          "url": "https://www.allmenus.com/wi/madison/783525-hot-n-spicy/menu/"
+        }
+      ]
+    },
+    {
+      "id": "buraka-williamson",
+      "name": "Buraka",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Ethiopian",
+        "East African"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "1210 Williamson St"
+      },
+      "discovery_notes": "Order a dish served with injera and note how the bread works with the stew.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.buraka-madison.com/our-menu/"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.buraka-madison.com/dinner-menu/"
+        }
+      ]
+    },
+    {
+      "id": "mishqui-downtown",
+      "name": "Mishqui Peruvian Bistro — Downtown",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Peruvian"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "225 King St"
+      },
+      "discovery_notes": "Start with seafood ceviche or the rotisserie chicken with fried rice. The downtown listing is the one to use.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://www.mishquiperu.com/"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.mishquiperu.com/product/gluten-free-seafood-ceviche/680"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.mishquiperu.com/product/monstrito-rotisserie-chicken-w-fries-fried-rice-lf-/815"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.opentable.com/r/mishqui-peruvian-bistro-madison"
+        }
+      ]
+    },
+    {
+      "id": "meze-sun-prairie",
+      "name": "Meze Mediterranean Grill",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Turkish",
+        "Mediterranean"
+      ],
+      "location": {
+        "community": "Sun Prairie",
+        "address": "503 W Main St"
+      },
+      "discovery_notes": "Try the döner kebab plate and record what sides are included.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "menu",
+          "url": "https://www.mezemediterranean.com/menu-lbzsq"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.travelwisconsin.com/food-drink/restaurants/meze-mediterranean-grill-sun-prairie"
+        }
+      ]
+    },
+    {
+      "id": "tapatios-fitchburg",
+      "name": "Tapatios Cocina Mexicana",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Mexican"
+      ],
+      "location": {
+        "community": "Fitchburg",
+        "address": "2990 Cahill Main, Suite 100"
+      },
+      "discovery_notes": "Look for the birria quesatacos and consommé. The menu marks them as a special.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.tapatiosfitchburg.com/contact-us"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.tapatiosfitchburg.com/online-ordering"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.travelwisconsin.com/food-drink/restaurants/tapatios-fitchburg"
+        }
+      ]
+    },
+    {
+      "id": "rising-sons-verona",
+      "name": "Rising Sons Lao & Thai — Verona",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Lao",
+        "Thai"
+      ],
+      "location": {
+        "community": "Verona",
+        "address": "600 W Verona Ave"
+      },
+      "discovery_notes": "Look for mok pa, banana-leaf-steamed catfish, on the Verona menu.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.hellorisingsons.com/"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.hellorisingsons.com/product/mok-pa/58"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://nextdoor.com/pages/rising-sons-lao-and-thai-cuisine-verona-wi/"
+        }
+      ]
+    },
+    {
+      "id": "thalaivas-middleton",
+      "name": "Thalaivas — Middleton",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Indian"
+      ],
+      "location": {
+        "community": "Middleton",
+        "address": "1920 Parmenter St"
+      },
+      "discovery_notes": "Try a biryani and check the branch menu for South Indian specialties.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://thalaivaskitchen.com/"
+        }
+      ]
+    },
+    {
+      "id": "rexs-innkeeper-waunakee",
+      "name": "Rex's Innkeeper",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "American",
+        "Wisconsin supper club"
+      ],
+      "location": {
+        "community": "Waunakee",
+        "address": "301 N Century Ave"
+      },
+      "ownership": "Family-owned",
+      "discovery_notes": "Check the Friday special or the cod sandwich for a local supper-club comparison.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://rexsinnkeeper.com/"
+        },
+        {
+          "type": "menu",
+          "url": "https://rexsinnkeeper.com/waunakee-waunakee-rex-s-innkeeper-food-menu"
+        },
+        {
+          "type": "official_site",
+          "url": "https://rexsinnkeeper.com/waunakee-waunakee-rex-s-innkeeper-about"
+        }
+      ]
+    },
+    {
+      "id": "norske-nook-deforest",
+      "name": "Norske Nook — DeForest",
+      "status": "candidate",
+      "format": "bakery and restaurant",
+      "cuisines": [
+        "Norwegian-American",
+        "American"
+      ],
+      "location": {
+        "community": "DeForest",
+        "address": "100 E Holum St"
+      },
+      "discovery_notes": "Start with a slice of pie and ask which Norwegian-American dishes are available. Address and offerings checked against public listings.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "public_listing",
+          "url": "https://business.deforestarea.com/list/member/norske-nook-deforest-600"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.travelwisconsin.com/food-drink/restaurants/norske-nook-deforest"
+        }
+      ]
+    },
+    {
+      "id": "mcfarland-house-cafe",
+      "name": "McFarland House Cafe",
+      "status": "candidate",
+      "format": "cafe",
+      "cuisines": [
+        "American"
+      ],
+      "location": {
+        "community": "McFarland",
+        "address": "5923 Exchange St"
+      },
+      "discovery_notes": "Try a breakfast sandwich and check the pastry case for that day's bake.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.mcfarlandhousecafe.com/"
+        },
+        {
+          "type": "menu",
+          "url": "https://order.toasttab.com/online/mcfarland-house-cafe-5923-exchange-st"
+        }
+      ]
+    },
+    {
+      "id": "zela-brasil",
+      "name": "Zela Brasil",
+      "status": "candidate",
+      "format": "food truck",
+      "cuisines": [
+        "Brazilian"
+      ],
+      "location": {
+        "community": "Madison area",
+        "address": null
+      },
+      "discovery_notes": "Check the operator's schedule for a truck stop. The site also lists frozen coxinha, pão de queijo and brigadeiros for preorder.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://www.zelabr.com/"
+        }
+      ]
+    },
+    {
+      "id": "el-wiscorican",
+      "name": "El Wiscorican",
+      "status": "candidate",
+      "format": "food truck",
+      "cuisines": [
+        "Puerto Rican"
+      ],
+      "location": {
+        "community": "Madison area",
+        "address": null
+      },
+      "discovery_notes": "Listed by Madison Food Trucks. Confirm a public stop and current menu before making a trip.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "public_listing",
+          "url": "https://madisonfoodtrucks.com/member/elwiscorican"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://unitedtribes.com/business/el-wiscorican-68248"
+        }
+      ]
+    },
+    {
+      "id": "ichiban-sichuan-park",
+      "name": "Ichiban Sichuan — South Park",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Chinese",
+        "Sichuan"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "610 S Park St"
+      },
+      "discovery_notes": "Try mapo tofu. Compare the balance of chile, Sichuan pepper and fermented bean flavor.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "menu",
+          "url": "https://ichibanszechuan.com/"
+        }
+      ]
+    },
+    {
+      "id": "sultan-williamson",
+      "name": "Sultan",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Pakistani",
+        "Punjabi"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "1054 Williamson St"
+      },
+      "discovery_notes": "Check the current à la carte menu and tasting-menu price before choosing a format.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://sultanmadison.com/"
+        },
+        {
+          "type": "menu",
+          "url": "https://sultanmadison.com/food-menu"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://madison365.com/sultan-chef-to-release-zameen-cookbook-inspired-by-restaurant-favorites/"
+        }
+      ]
+    },
+    {
+      "id": "pauls-pelmeni-gilman",
+      "name": "Paul's Pel'meni",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Russian",
+        "Eastern European"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "414 W Gilman St"
+      },
+      "discovery_notes": "Try a mixed order of beef and potato pelmeni.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://paulspelmeni.com/"
+        },
+        {
+          "type": "menu",
+          "url": "https://paulspelmenimadison.com/"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.travelwisconsin.com/food-drink/restaurants/paul-s-pel-meni"
+        }
+      ]
+    },
+    {
+      "id": "himali-chulo-state",
+      "name": "Himali Chulo",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Nepali",
+        "Tibetan"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "318 State St"
+      },
+      "discovery_notes": "The public ordering menu lists a combination platter with momos, dal, roti and a samosa.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "third_party_menu",
+          "url": "https://www.ubereats.com/store/himali-chulo-restaurant-madison/uLpbV8niWdWIoU2W2SkDEg"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.restaurantji.com/wi/madison/himali-chulo-nepali-tibetan-restaurant-/"
+        }
+      ]
+    },
+    {
+      "id": "sols-on-the-square",
+      "name": "Sol's on the Square",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Korean"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "117 E Mifflin St"
+      },
+      "discovery_notes": "Try bibimbap or a stew and record the side dishes served.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_site",
+          "url": "https://solsmadison.weebly.com/"
+        },
+        {
+          "type": "third_party_menu",
+          "url": "https://eatstreet.com/madison-wi/restaurants/sols-on-the-square-madison"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://isthmus.com/locations/sols-on-the-square/"
+        }
+      ]
+    },
+    {
+      "id": "saigon-noodles-odana",
+      "name": "Saigon Noodles",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Vietnamese"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "6754 Odana Rd"
+      },
+      "discovery_notes": "Start with the house phở and note the broth and accompaniments.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.saigonnoodles.co/location"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.saigonnoodles.co/menu"
+        }
+      ]
+    },
+    {
+      "id": "ramen-station-park",
+      "name": "Ramen Station",
+      "status": "candidate",
+      "format": "restaurant",
+      "cuisines": [
+        "Japanese",
+        "Ramen"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "1124 S Park St"
+      },
+      "discovery_notes": "Try tonkotsu ramen. Record broth, noodle texture and toppings.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.ramenstationwi.com/locationinfo"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.ramenstationwi.com/order/main/popular-items"
+        }
+      ]
+    },
+    {
+      "id": "casetta-kitchen-madison",
+      "name": "Casetta Kitchen and Counter",
+      "status": "candidate",
+      "format": "deli",
+      "cuisines": [
+        "Italian-American"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "222 W Washington Ave, Suite 30"
+      },
+      "discovery_notes": "Try a specialty deli sandwich on the house bread.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.casettakitchen.com/contact-us"
+        },
+        {
+          "type": "menu",
+          "url": "https://www.casettakitchen.com/"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.visitmadison.com/listings/casetta-kitchen-and-counter/184738/"
+        }
+      ]
+    },
+    {
+      "id": "global-market-food-hall",
+      "name": "Global Market & Food Hall",
+      "status": "candidate",
+      "format": "market and food hall",
+      "cuisines": [
+        "Multiple Asian traditions"
+      ],
+      "location": {
+        "community": "Madison",
+        "address": "2161 Zeier Rd"
+      },
+      "discovery_notes": "Scout individual vendors and record the stall for any dish tried.",
+      "last_checked": "2026-12-24",
+      "sources": [
+        {
+          "type": "official_location",
+          "url": "https://www.globalmarketfoodhall.com/contact"
+        },
+        {
+          "type": "official_site",
+          "url": "https://www.globalmarketfoodhall.com/food"
+        }
+      ]
+    }
+  ]
+}
