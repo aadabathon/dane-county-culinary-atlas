@@ -6,7 +6,7 @@ Updated December 24, 2026. Addresses, branch notes and verification sources are 
 
 | Order | Stop | What to try and why | Menu or listing |
 | --- | --- | --- | --- |
-| 1 | Swagat — Sun Prairie | The planned outing. Try masala dosa ($10.95) or chicken dum biryani ($18.95) and use Swad as a familiar point of comparison. | [Sun Prairie ordering menu](https://order.toasttab.com/online/swagat-sun-praire-298-south-grand-avenue) |
+| 1 | Swagat — Sun Prairie | The planned outing. See the [first-visit plan](#swagat-first-visit) for a shared order and cost estimate. | [Sun Prairie ordering menu](https://order.toasttab.com/online/swagat-sun-praire-298-south-grand-avenue) |
 | 2 | El Sabor de Puebla — Fourth Street, Madison | Ask about mole. This is the first regional Mexican comparison with the established Habanero’s rotation. | [Restaurant menu](https://www.pueblamadison.com/menu) |
 | 3 | La Pollera Colombiana — East Washington, Madison | Try bandeja paisa and record portion and spend for a comparison with La Taguara on the same corridor. | [Locations and ordering](https://lapolleracolombianarestaurantwi.com/la-pollera-colombiana-restaurant/locations/) |
 | 4 | Hot 'n Spicy — Monona Drive, Madison | Try the drunken noodles at the new storefront, 4604 Monona Dr, and note portion and heat. | [Move details](https://ibmadison.com/hot-n-spicy-moves-into-former-mishqui-peruvian-bistro-location-on-monona-drive/), [menu](https://www.allmenus.com/wi/madison/783525-hot-n-spicy/menu/) |
@@ -15,6 +15,23 @@ Updated December 24, 2026. Addresses, branch notes and verification sources are 
 | 7 | Meze Mediterranean Grill — Sun Prairie | Try the döner kebab plate. A second Sun Prairie outing adds Turkish and Mediterranean coverage. | [Restaurant menu](https://www.mezemediterranean.com/menu-lbzsq) |
 
 Record a fresh benchmark meal at La Taguara between these outings. A dated order with total spend will make the value comparisons easier to interpret.
+
+## Swagat first visit
+
+**298 S Grand Ave, Sun Prairie.** Aim for 6 p.m. Lunch is listed daily from 10 a.m. to 2:30 p.m. Dinner starts at 4 p.m. The booking listing closes at 9 p.m. and pickup lists 9:30 p.m. Hours and prices checked December 24, 2026. For holiday hours, the Sun Prairie number is 608-318-2484. [Booking and dining hours](https://www.opentable.com/r/swagat-sun-prairie), [pickup hours](https://toast.app/r/swagat-sun-praire-298-south-grand-avenue/order?diningOption=pickup), [restaurant contact](https://www.swagatmadison.com/contact)
+
+| Shared order for four | Listed price |
+| --- | ---: |
+| Mysore masala dosa × 2 | $21.90 |
+| Goat dum biryani | $19.95 |
+| Tandoori paneer tikka | $16.95 |
+| Dahi ke kabab | $13.95 |
+| **Food subtotal** | **$72.75** |
+
+Ask for the dosas to come out first so everyone can taste them while crisp. The goat biryani, tandoor-cooked paneer and potato-yogurt patties give the table three other points of comparison. Budget about **$91 total, or $23 per person**, using 5.5% sales tax and a 20% pretax tip, with water. [Sun Prairie menu](https://order.toasttab.com/online/swagat-sun-praire-298-south-grand-avenue), [Wisconsin sales tax rates](https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx/)
+
+For a menu-price reference, La Taguara on East Washington lists a cachapa with cheese and crispy pork for $19.99 before tax and tip. The Swagat food subtotal works out to about $18.19 per person if split evenly. Use the amount paid and how much each person ate when logging the value comparison. [La Taguara East Washington menu](https://lataguara-madison.com/menu/east-washington)
+
 
 ## Other outings by area
 

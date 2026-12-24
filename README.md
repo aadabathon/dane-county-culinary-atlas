@@ -1,31 +1,35 @@
 # Dane County Culinary Atlas
 
-A personal dining journal and discovery list for Dane County, based in Monona. Explore distinctive dishes across culinary traditions, with an emphasis on exceptional food, affordability, generous portions and independently owned businesses. **The benchmark to beat is La Taguara on East Washington.**
+A personal field guide to distinctive dishes, independent kitchens and good meals for the money. Based in Monona, Wisconsin.
 
-## Current rankings
+<img src="assets/atlas-cover.webp" width="720" alt="Screen-printed illustration of a Wisconsin lake on a dinner plate, surrounded by an arepa, biryani and a pastry">
 
-| Leaderboard | Starting point |
+[Rankings](rankings.md) · [Next outings](wishlist.md) · [Cuisine index](cuisines.md) · [Restaurant directory](restaurants.json)
+
+## The rankings
+
+| Leaderboard | Current standing |
 | --- | --- |
-| Absolute food quality | Open pending scored visits. The handoff describes La Taguara as exceptional. |
-| Cost-adjusted quality | La Taguara — East Washington is the current personal benchmark. Its meal cost and score are pending a recorded visit. |
+| **Absolute food quality** | Open pending scored visits. The first impression of La Taguara was exceptional. |
+| **Cost-adjusted quality** | **La Taguara — East Washington** is the benchmark to beat. |
 
-The handoff confirms five places visited. See [rankings.md](rankings.md) for the original impressions and what qualifies a visit for each leaderboard.
+[See the prior visits and scoring guide](rankings.md). The rankings are based on firsthand meals. The [wishlist](wishlist.md) tracks unvisited places and their sources.
 
-## Explore
+## Explore from Monona
 
-Start with [the wishlist](wishlist.md) for the next outings from Monona. Use [the cuisine index](cuisines.md) for gaps in coverage and [the restaurant database](restaurants.json) for addresses, branch-specific menus and source links.
+**Next up is Swagat in Sun Prairie.** The [first-visit plan](wishlist.md#swagat-first-visit) has a shareable order, branch hours and a budget for four.
 
-The area includes Madison, Monona, Sun Prairie, Middleton, Fitchburg, DeForest, Verona, Waunakee, McFarland and the rest of Dane County. The initial sweep includes a candidate or confirmed visit in each named community.
+The directory covers Madison, Monona, Sun Prairie, Middleton, Fitchburg, DeForest, Verona, Waunakee, McFarland and the rest of Dane County. The cuisine index tracks traditions explored and where to look next.
 
-## Record a visit
+## Record a meal
 
 1. Copy the [visit template](visits/template.md) to `visits/YYYY-MM-DD-restaurant-id.md`. Add a suffix for multiple visits to the same place on the same day.
-2. Use the actual branch and date. Record the dishes, total paid, what the total covers and your observations. Enter `Unknown` for missing details. A menu price can help plan a visit, while the amount paid belongs in the dining record.
+2. Record the actual branch, date, dishes, bill and what the total covers. Use `Unknown` for missing details. Menu prices help plan a visit. The amount paid belongs in the dining record.
 3. Match or add the branch in [restaurants.json](restaurants.json), mark it `visited`, and update the [wishlist](wishlist.md), [cuisine index](cuisines.md) and [rankings](rankings.md) as applicable.
 
 ## Maintain the atlas
 
-- Review the wishlist monthly. Check the next outings and any reported moves or closures against restaurant websites, branch menus and public listings. Record the date and links used. For trucks and pop-ups, verify the next public stop before making a dedicated trip.
-- Look for a few strong additions across underrepresented cuisines or towns each cycle. Consider the cost of a realistic order, whether the food merits the trip from Monona and whether a dish offers a new point of comparison.
-- Use stable IDs for dining locations. A `null` location on a visited entry means the handoff did not identify the branch. A mobile entry can have a service area and no fixed address.
-- Use `planned` for an outing already selected and `candidate` for an option under consideration. Record reported moves, temporary closures or other listing changes in the listing notes with sources. Keep historical visit records tied to where the meals happened.
+- Every month, check the next outings and reported moves or closures against restaurant sites, branch menus and public listings. Record the date and source links. Verify the next public stop for trucks and pop-ups.
+- Look for a few strong additions across underrepresented cuisines or towns each cycle. Consider the cost of a realistic order, the trip from Monona and what distinctive dish makes the stop worth exploring.
+- Use stable IDs for dining locations. A `null` location on a visited entry means the branch is unknown. A mobile entry can have a service area and no fixed address.
+- Use `planned` for an outing already selected and `candidate` for an option under consideration. Record reported moves, temporary closures and other listing changes with sources. Keep historical dining records tied to where the meals happened.

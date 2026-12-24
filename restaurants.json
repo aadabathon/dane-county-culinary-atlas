@@ -145,7 +145,7 @@
         "community": "Sun Prairie",
         "address": "298 S Grand Ave"
       },
-      "discovery_notes": "The location's menu lists masala dosa and chicken dum biryani.",
+      "discovery_notes": "The branch menu lists Mysore masala dosa, goat dum biryani, tandoori paneer tikka and dahi ke kabab. The booking listing shows dining from 4 to 9 p.m. and the pickup listing runs to 9:30 p.m.",
       "last_checked": "2026-12-24",
       "sources": [
         {
@@ -159,6 +159,14 @@
         {
           "type": "public_listing",
           "url": "https://visitsunprairie.com/places/swagat-indian-cuisine/"
+        },
+        {
+          "type": "public_listing",
+          "url": "https://www.opentable.com/r/swagat-sun-prairie"
+        },
+        {
+          "type": "ordering_hours",
+          "url": "https://toast.app/r/swagat-sun-praire-298-south-grand-avenue/order?diningOption=pickup"
         }
       ]
     },
