@@ -4,7 +4,7 @@ A personal field guide to distinctive dishes, independent kitchens and good meal
 
 <img src="assets/atlas-cover.webp" width="720" alt="Screen-printed illustration of a Wisconsin lake on a dinner plate, surrounded by an arepa, biryani and a pastry">
 
-[Rankings](rankings.md) · [Next outings](wishlist.md) · [Cuisine index](cuisines.md) · [Restaurant directory](restaurants.json)
+[Rankings](rankings.md) · [Next outings](wishlist.md) · [On the Horizon](on%20the%20horizon/README.md) · [Cuisine index](cuisines.md) · [Restaurant directory](restaurants.json)
 
 ## The rankings
 
