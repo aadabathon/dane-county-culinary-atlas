@@ -10,14 +10,14 @@ A personal field guide to distinctive dishes, independent kitchens and good meal
 
 | Leaderboard | Current standing |
 | --- | --- |
-| **Absolute food quality** | [Swagat — Sun Prairie: 8.4/10](visits/2026-12-25-swagat-sun-prairie.md) (first scored visit). La Taguara is exceptional but still unscored. |
-| **Cost-adjusted quality** | **La Taguara — East Washington** is the benchmark to beat. |
+| **Absolute food quality** | [Swagat — Sun Prairie: 8.8/10](visits/2026-12-25-swagat-sun-prairie.md) (first scored visit). La Taguara is exceptional but still unscored. |
+| **Cost-adjusted quality** | [Swagat — Sun Prairie: 8.4/10](visits/2026-12-25-swagat-sun-prairie.md). **La Taguara — East Washington** remains the unscored benchmark to beat. |
 
 [See the prior visits and scoring guide](rankings.md). The rankings are based on firsthand meals. The [wishlist](wishlist.md) tracks unvisited places and their sources.
 
 ## Explore from Monona
 
-**Latest visit:** [Swagat in Sun Prairie](visits/2026-12-25-swagat-sun-prairie.md) — 8.4/10. See the [wishlist](wishlist.md) for upcoming outings and Swagat revisit ideas.
+**Latest visit:** [Swagat in Sun Prairie](visits/2026-12-25-swagat-sun-prairie.md) — 8.8/10 food, 8.4/10 value. See the [wishlist](wishlist.md) for upcoming outings and Swagat revisit ideas.
 
 The directory covers Madison, Monona, Sun Prairie, Middleton, Fitchburg, DeForest, Verona, Waunakee, McFarland and the rest of Dane County. The cuisine index tracks traditions explored and where to look next.
 

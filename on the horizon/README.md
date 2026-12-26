@@ -28,7 +28,7 @@ These are practical first orders across several cuisines. The prices shown are f
 | [David’s Jamaican Cuisine](around-the-county.md#monona-mcfarland-and-fitchburg), Monona | Jerk chicken | $16.95 |
 | [Meze](around-the-county.md#sun-prairie-and-the-eastern-villages), Sun Prairie | Döner plate with rice and pita | $19.00 |
 
-**Already explored:** [Swagat — Sun Prairie](../visits/2026-12-25-swagat-sun-prairie.md) scored 8.4/10. The [original meal plan](../wishlist.md#swagat-first-visit) remains an option for a revisit, estimated at $23 per person for four.
+**Already explored:** [Swagat — Sun Prairie](../visits/2026-12-25-swagat-sun-prairie.md) scored 8.8/10 food quality and 8.4/10 cost-adjusted ($45/person on average). The [original meal plan](../wishlist.md#swagat-first-visit) remains an option for a revisit, estimated at $23 per person for four.
 
 ## How to read the prices
 

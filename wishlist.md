@@ -17,7 +17,7 @@ Record a fresh benchmark meal at La Taguara between these outings. A dated order
 
 ## Swagat first visit
 
-**Completed December 25, 2026 — [8.4/10 visit review](visits/2026-12-25-swagat-sun-prairie.md).** The original plan below is retained for a possible revisit to explore less familiar dishes; it is not a record of what was actually ordered or paid.
+**Completed December 25, 2026 — [8.8/10 food, 8.4/10 value visit review](visits/2026-12-25-swagat-sun-prairie.md).** The original plan below is retained for a possible revisit to explore less familiar dishes; it is not a record of what was actually ordered or paid.
 
 **298 S Grand Ave, Sun Prairie.** Aim for 6 p.m. Lunch is listed daily from 10 a.m. to 2:30 p.m. Dinner starts at 4 p.m. The booking listing closes at 9 p.m. and pickup lists 9:30 p.m. Hours and prices checked December 24, 2026. For holiday hours, the Sun Prairie number is 608-318-2484. [Booking and dining hours](https://www.opentable.com/r/swagat-sun-prairie), [pickup hours](https://toast.app/r/swagat-sun-praire-298-south-grand-avenue/order?diningOption=pickup), [restaurant contact](https://www.swagatmadison.com/contact)
 

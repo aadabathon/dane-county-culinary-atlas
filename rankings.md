@@ -4,13 +4,17 @@
 
 The leaderboard currently has one scored visit.
 
-| Rank | Restaurant | Original rating | Atlas score (1–5) | Visit |
+| Rank | Restaurant | Personal rating | Atlas score (1–5) | Visit |
 | --- | --- | ---: | ---: | --- |
-| 1 | Swagat — Sun Prairie | 8.4/10 | 4.2/5 | [2026-12-25](visits/2026-12-25-swagat-sun-prairie.md) |
+| 1 | Swagat — Sun Prairie | 8.8/10 | 4.4/5 | [2026-12-25](visits/2026-12-25-swagat-sun-prairie.md) |
 
 La Taguara’s handoff assessment is **exceptional**. It remains unranked until a numeric score is recorded.
 
 ## Cost-adjusted quality
+
+| Rank | Restaurant | Personal rating | Atlas score (1–5) | Average spend per person | Price tier | Visit |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| 1 | Swagat — Sun Prairie | 8.4/10 | 4.2/5 | $45 | $$$ | [2026-12-25](visits/2026-12-25-swagat-sun-prairie.md) |
 
 | Benchmark | Personal assessment | Scored visits |
 | --- | --- | --- |
