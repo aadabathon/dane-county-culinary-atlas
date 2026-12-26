@@ -2,7 +2,13 @@
 
 ## Absolute food quality
 
-The leaderboard is open. La Taguara’s handoff assessment is **exceptional**. A scored dining record will establish its place on this leaderboard.
+The leaderboard currently has one scored visit.
+
+| Rank | Restaurant | Original rating | Atlas score (1–5) | Visit |
+| --- | --- | ---: | ---: | --- |
+| 1 | Swagat — Sun Prairie | 8.4/10 | 4.2/5 | [2026-12-25](visits/2026-12-25-swagat-sun-prairie.md) |
+
+La Taguara’s handoff assessment is **exceptional**. It remains unranked until a numeric score is recorded.
 
 ## Cost-adjusted quality
 
@@ -23,6 +29,8 @@ The leaderboard is open. La Taguara’s handoff assessment is **exceptional**. A
 Visit dates, orders, bills and numeric ratings were unavailable in the handoff.
 
 ## Scoring future visits
+
+When a score is given out of 10, preserve the original rating and divide by two for the 1–5 leaderboard.
 
 - **Absolute food quality, 1–5.** Judge flavor, execution, ingredient quality and perceived freshness. Use 1 for poor, 2 for uneven, 3 for good, 4 for excellent and 5 for exceptional.
 - **Cost-adjusted quality, 1–5.** Judge food quality, distinctiveness and the portion you received for the cost of your meal. Use 1 for poor value, 2 for below-average value, 3 for fair value, 4 for very good value and 5 for exceptional value. Use La Taguara as the reference point. Compare similar orders and call out shared meals, drinks or discounts that materially affect the bill.

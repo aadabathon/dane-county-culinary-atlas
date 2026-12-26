@@ -7,7 +7,7 @@ Visited entries reflect the handoff. Candidates below refer to the [wishlist](wi
 | Venezuelan | La Taguara, East Washington | Revisit to document a benchmark meal and its cost. |
 | Colombian, Peruvian and Brazilian | — | La Pollera Colombiana, Mishqui and Zela Brasil. |
 | Mexican | Habanero's and Mexican-inspired Qdoba | Puebla at El Sabor de Puebla, plus birria at Tapatios. Scout additional regional menus from Oaxaca and the Yucatán. |
-| Indian, Pakistani and Nepali | Swad for Indian | Swagat and Thalaivas, Pakistani and Punjabi dishes at Sultan, Nepali and Tibetan dishes at Himali Chulo. |
+| Indian, Pakistani and Nepali | Swad and [Swagat](visits/2026-12-25-swagat-sun-prairie.md) for Indian | Revisit Swagat and try Thalaivas, Pakistani and Punjabi dishes at Sultan, Nepali and Tibetan dishes at Himali Chulo. |
 | Thai and Lao | — | Hot 'n Spicy and Rising Sons. |
 | Vietnamese, Korean, Japanese and regional Chinese | — | Saigon Noodles, Sol's, Ramen Station and Ichiban Sichuan. Look beyond ramen and Sichuan on the next pass. |
 | Ethiopian and other African | — | Buraka for Ethiopian and East African dishes. Scout other African traditions, including West African. |

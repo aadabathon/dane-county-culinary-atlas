@@ -1,5 +1,17 @@
 # Restaurant visit
 
+## Original excerpt
+
+```text
+
+```
+
+## TLDR
+
+>
+
+## Visit details
+
 - **Date** — YYYY-MM-DD
 - **Restaurant ID** —
 - **Location and branch** —
@@ -14,7 +26,7 @@
 - **Distinctiveness** —
 - **Revisit potential** —
 - **Personal notes** —
-- **Absolute food quality, 1–5** —
+- **Absolute food quality** — Preserve the original rating; include the 1–5 equivalent if given out of 10.
 - **Cost-adjusted quality, 1–5** —
 
 Use the [ranking guide](../rankings.md) for scores. Enter `Unknown` where details are unavailable and `Pending` for scores you haven't assigned.
